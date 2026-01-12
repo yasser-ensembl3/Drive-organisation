@@ -1,0 +1,102 @@
+{
+  "timestamp": "2026-01-12T18:25:00.000000+00:00",
+  "actions": [
+    {
+      "action": "delete_shortcut",
+      "id": "1p8OMYe2uUbM4Le0rzjU4AMNHVE43HOC3",
+      "name": "Quarterly result (shortcut)"
+    },
+    {
+      "action": "move",
+      "id": "1W8JpWlOXcL2telVbmcSi4CLqTYYRPVL6",
+      "name": "Quarterly result",
+      "from": "root",
+      "to": "1-Projects",
+      "to_id": "116b7Irehc5WwXFd3TId9aRd4ktBMj_tS",
+      "previous_parents": "0AElLh8mluFcUUk9PVA"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1svthdmRGRVn4hRaApB27HU1h1lOAQS44",
+      "name": "https://www.goodreads.com/quotes/tag/business?page=1",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1VQ0BW-7pIzyWKb6Pb_h8bmH_88Z9kPLF",
+      "name": "https://www.goodreads.com/quotes/tag/business?page=1",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1-hkaHG0M26JlYLTD0iruBEjrHUOOrUCr",
+      "name": "https://www.goodreads.com/quotes/tag/business?page=1",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1SAFOSYnAjAZeRZO4WPjGA3EJwvdmxCJx",
+      "name": "https://www.goodreads.com/quotes/tag/business?page=1",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1L8ohQiX_xVx5MqqkOfp2g2s8cf5STteO",
+      "name": "weddingCA.csv",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "1gcjaIvcsYKg8ZsCFbjpfezlz6hf8ESm-ojwPy_xPdrg",
+      "name": "CONTENTS",
+      "reason": "duplicate"
+    },
+    {
+      "action": "trash_duplicate",
+      "id": "190MNX1xHvpclHnCtfp_dWung3ZwAljZRevErQswNJn0",
+      "name": "Tao Te Ching",
+      "reason": "duplicate"
+    },
+    {
+      "action": "create_folder",
+      "id": "1-M64wBnzZ8r_dKtwKOV1u36IgbCF7gfV",
+      "name": "Voice Memos",
+      "parent": "3-Resources"
+    },
+    {
+      "action": "move_to_subfolder",
+      "folder": "Voice Memos",
+      "files_count": 10,
+      "files": ["Recording 2025-10-30T17:04:32.867-04:00", "Recording 2025-10-30T16:58:45.326-04:00", "etc."],
+      "from": "3-Resources"
+    },
+    {
+      "action": "move_to_archives",
+      "files_count": 5,
+      "files": ["test 2_test 2_20251205_110026.md", "test 2.csv", "test 2", "test_test_20251205_105524.md", "Test scraping"],
+      "from": "3-Resources",
+      "to": "4-Archives"
+    },
+    {
+      "action": "organize_resources",
+      "timestamp": "2026-01-12T18:25:00.000000+00:00",
+      "groups_created": 13,
+      "files_organized": 81,
+      "groups": [
+        {"name": "Tao Te Ching Book", "files_count": 20},
+        {"name": "Tao Business Resources", "files_count": 4},
+        {"name": "E-commerce Product Data", "files_count": 14},
+        {"name": "Real Estate Analysis", "files_count": 8},
+        {"name": "Travel Planning", "files_count": 3},
+        {"name": "Financial Documents", "files_count": 6},
+        {"name": "Customer Data Exports", "files_count": 8},
+        {"name": "API Credentials", "files_count": 3},
+        {"name": "Psychology & Content Creation", "files_count": 3},
+        {"name": "Personal CVs & Contacts", "files_count": 3},
+        {"name": "Fellow LMS Project", "files_count": 3},
+        {"name": "Reading Materials", "files_count": 2},
+        {"name": "Notes & References", "files_count": 4}
+      ]
+    }
+  ]
+}

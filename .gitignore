@@ -1,0 +1,18 @@
+# Credentials and tokens (sensitive)
+credentials.json
+token.json
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Claude Code internal
+.claude/
+
+# Generated files (can be regenerated)
+files_to_classify.json
+resources_to_organize.json
+
+# OS files
+.DS_Store
